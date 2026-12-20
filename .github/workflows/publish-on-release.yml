@@ -65,7 +65,7 @@ jobs:
               $extra_flags \
               -p:PublishDir=bin
 
-            cp -f "../THIRD-PARTY-NOTICES.txt" "bin/THIRD-PARTY-NOTICES.txt"
+            cp -f "THIRD-PARTY-NOTICES.txt" "bin/THIRD-PARTY-NOTICES.txt"
 
             echo "--- bin contents ($1) ---"
             ls -la bin
