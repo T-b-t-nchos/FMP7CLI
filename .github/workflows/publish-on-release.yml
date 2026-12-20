@@ -65,6 +65,8 @@ jobs:
               $extra_flags \
               -p:PublishDir=bin
 
+            Copy-Item "..\THIRD-PARTY-NOTICES.txt" "bin\THIRD-PARTY-NOTICES.txt" -Force
+
             echo "--- bin contents ($1) ---"
             ls -la bin
 
