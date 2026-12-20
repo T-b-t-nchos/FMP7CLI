@@ -58,7 +58,7 @@ jobs:
 
             dotnet publish -c Release -r "$1" -f net10.0-windows7.0 \
               --self-contained false \
-              -p:PublishTrimmed=true \
+              -p:PublishTrimmed=false \
               -p:AssemblyName=FMP7CLI \
               -p:PublishSingleFile=true \
               -p:EnableWindowsTargeting=true \
